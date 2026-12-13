@@ -115,7 +115,9 @@ Edit `.env` with your credentials:
 
 | Variable | Required | Default | Description |
 |----------|----------|---------|-------------|
-| `OPENAI_API_KEY` | ✅ | — | Your OpenAI API key (`sk-...`) |
+| `OPENAI_API_KEY` | ✅* | — | Your OpenAI API key (`sk-...`) |
+| `MESH_API_KEY` | ➖ | — | *Use instead of `OPENAI_API_KEY` when going through MeshAPI (takes precedence) |
+| `OPENAI_BASE_URL` | ➖ | OpenAI default | OpenAI-compatible endpoint, e.g. `https://api.meshapi.ai/v1`; with MeshAPI prefix models, e.g. `openai/gpt-4o` |
 | `NEO4J_URI` | ✅ | `bolt://localhost:7687` | Local Bolt URI, or `neo4j+s://<id>.databases.neo4j.io` for AuraDB |
 | `NEO4J_USERNAME` | ✅ | `neo4j` | Neo4j username |
 | `NEO4J_PASSWORD` | ✅ | — | Neo4j password |
